@@ -27,6 +27,7 @@ let grabY = 0;
 let topLayer = 1;
 
 let quietReady = false;
+let pageActive = true;
 
 let feedUsers = [
     "@jess.w",
@@ -133,6 +134,9 @@ function breakStillness() {
 }
 
 function tick() {
+    if (pageActive === false) {
+        return;
+    }
     timeHere = timeHere + 100;
     stillTime = stillTime + 100;
     if (stillTime >= 1000) {
@@ -379,6 +383,15 @@ window.addEventListener("scroll", function () {
     if (currentScene === 1) {
         updateFeed();
     }
+});
+
+window.addEventListener("blur", function () {
+    pageActive = false;
+});
+
+window.addEventListener("focus", function () {
+    pageActive = true;
+    stillTime = 0;
 });
 
 document.addEventListener("mousemove", moveDrag);
