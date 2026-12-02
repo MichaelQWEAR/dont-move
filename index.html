@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don't Move</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="stillBar"></div>
+
+    <div class="scene" id="sceneIntro">
+        <p class="small" id="introWelcome">CCT 360 Project 3</p>
+        <h1 id="introTitle">Don't move.</h1>
+        <p id="introText">Don't touch anything for 3 seconds.</p>
+        <p class="small" id="introCredit">Michael Yang</p>
+    </div>
+
+    <div class="scene" id="sceneFeed">
+        <p id="feedCounter">0.0 screens</p>
+        <p class="small" id="feedHint">Scroll down</p>
+        <div id="feedList"></div>
+        <div id="feedEnd">
+            <p>End of feed</p>
+            <p class="small">Stop scrolling</p>
+        </div>
+    </div>
+
+    <div class="scene" id="sceneNotify">
+        <p id="notifyHint">Drag the notifications to the edge of the screen.</p>
+        <div id="notifyArea"></div>
+        <div id="notifyEnd">
+            <p id="notifyEndText"></p>
+            <p class="small">Let go of the mouse</p>
+        </div>
+    </div>
+
+    <div class="scene" id="sceneMirror">
+        <h2>Your stats</h2>
+        <div id="mirrorList"></div>
+        <p class="small" id="mirrorHint">Wait</p>
+    </div>
+
+    <div class="scene" id="sceneQuiet">
+        <div id="breathCircle"></div>
+        <p id="quietText">You finished. Try not to move.</p>
+        <a class="small" id="quietRestart" href="index.html">Start again</a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
